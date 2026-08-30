@@ -18,7 +18,7 @@ export const StudentDashboard: React.FC<StudentDashboardProps> = ({ onNavigateTa
   return (
     <div className="space-y-8 pb-16">
       {/* Student Banner */}
-      <div className="bg-gradient-to-r from-emerald-900 via-teal-900 to-slate-900 text-white rounded-3xl p-8 border border-emerald-800 shadow-2xl flex flex-wrap items-center justify-between gap-6">
+      <div className="bg-linear-to-r from-emerald-900 via-teal-900 to-slate-900 text-white rounded-3xl p-8 border border-emerald-800 shadow-2xl flex flex-wrap items-center justify-between gap-6">
         <div className="flex items-center gap-4">
           <img
             src={currentStudent.avatarUrl || 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=250'}
@@ -89,7 +89,7 @@ export const StudentDashboard: React.FC<StudentDashboardProps> = ({ onNavigateTa
 
       {/* Active Stage Quick Banner if exists */}
       {myInternship && (
-        <div className="bg-gradient-to-r from-indigo-50 to-emerald-50 p-6 rounded-3xl border border-indigo-100 flex flex-wrap items-center justify-between gap-4 text-xs">
+        <div className="bg-linear-to-r from-indigo-50 to-emerald-50 p-6 rounded-3xl border border-indigo-100 flex flex-wrap items-center justify-between gap-4 text-xs">
           <div className="space-y-1">
             <span className="text-[10px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-2.5 py-0.5 rounded-full">
               Stage En Cours ({myInternship.status})

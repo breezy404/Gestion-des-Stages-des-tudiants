@@ -21,7 +21,7 @@ export const CompanyDashboard: React.FC<CompanyDashboardProps> = ({ onNavigateTa
   return (
     <div className="space-y-8 pb-16">
       {/* Company Banner */}
-      <div className="bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 text-white rounded-3xl p-8 border border-blue-800 shadow-2xl flex flex-wrap items-center justify-between gap-6">
+      <div className="bg-linear-to-r from-blue-900 via-indigo-900 to-slate-900 text-white rounded-3xl p-8 border border-blue-800 shadow-2xl flex flex-wrap items-center justify-between gap-6">
         <div className="flex items-center gap-4">
           <img
             src={currentCompany.logoUrl || 'https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&q=80&w=250'}

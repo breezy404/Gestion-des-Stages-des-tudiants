@@ -34,7 +34,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
 
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight leading-tight">
             Simplifiez, Centralisez & Suivez vos{' '}
-            <span className="bg-gradient-to-r from-indigo-400 via-sky-300 to-emerald-400 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-indigo-400 via-sky-300 to-emerald-400 bg-clip-text text-transparent">
               Stages Étudiants
             </span>
           </h1>

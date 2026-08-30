@@ -158,7 +158,7 @@ export const DocumentViewerModal: React.FC<DocumentViewerModalProps> = ({
         </div>
 
         {/* Content Preview */}
-        <div className="p-8 overflow-y-auto flex-1 bg-slate-50 flex flex-col items-center justify-center min-h-[320px]">
+        <div className="p-8 overflow-y-auto flex-1 bg-slate-50 flex flex-col items-center justify-center min-h-80">
           <div className="bg-white p-8 rounded-2xl shadow-md border border-slate-200 w-full max-w-xl text-slate-800 space-y-6">
             <div className="text-center border-b border-slate-100 pb-4">
               <span className="text-[10px] font-bold tracking-widest text-indigo-600 uppercase bg-indigo-50 px-3 py-1 rounded-full">

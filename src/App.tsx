@@ -57,7 +57,7 @@ const MainContent: React.FC = () => {
 
       {/* Secondary Role Sub-Navbar if inside a role portal */}
       {activeRole === 'admin' && activeTab.startsWith('admin') && (
-        <div className="bg-slate-900 text-white text-xs border-b border-slate-800 py-2.5 px-4 sticky top-[97px] z-30 shadow-md">
+        <div className="bg-slate-900 text-white text-xs border-b border-slate-800 py-2.5 px-4 sticky top-24.25 z-30 shadow-md">
           <div className="max-w-7xl mx-auto flex items-center gap-2 overflow-x-auto">
             <span className="text-[10px] uppercase font-bold text-purple-400 mr-2 shrink-0">PORTAIL ADMIN :</span>
             {[
@@ -83,7 +83,7 @@ const MainContent: React.FC = () => {
       )}
 
       {activeRole === 'company' && activeTab.startsWith('company') && (
-        <div className="bg-slate-900 text-white text-xs border-b border-slate-800 py-2.5 px-4 sticky top-[97px] z-30 shadow-md">
+        <div className="bg-slate-900 text-white text-xs border-b border-slate-800 py-2.5 px-4 sticky top-24.25 z-30 shadow-md">
           <div className="max-w-7xl mx-auto flex items-center gap-2 overflow-x-auto">
             <span className="text-[10px] uppercase font-bold text-blue-400 mr-2 shrink-0">ESPACE RECRUTEUR :</span>
             {[
@@ -108,7 +108,7 @@ const MainContent: React.FC = () => {
       )}
 
       {activeRole === 'student' && activeTab.startsWith('student') && (
-        <div className="bg-slate-900 text-white text-xs border-b border-slate-800 py-2.5 px-4 sticky top-[97px] z-30 shadow-md">
+        <div className="bg-slate-900 text-white text-xs border-b border-slate-800 py-2.5 px-4 sticky top-24.25 z-30 shadow-md">
           <div className="max-w-7xl mx-auto flex items-center gap-2 overflow-x-auto">
             <span className="text-[10px] uppercase font-bold text-emerald-400 mr-2 shrink-0">ESPACE ÉTUDIANT :</span>
             {[
